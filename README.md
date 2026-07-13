@@ -1,17 +1,17 @@
 # Dinamina Font
 
-[![][Fontspector]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][OpenType]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Universal]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Google Fonts]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
-[![][Glyphset]](https://googlefonts.github.io/googlefonts-project-template/fontspector/fontspector-report.html)
+[![][Fontspector]](https://mooniak.github.io/dinamina-font/fontspector/fontspector-report.html)
+[![][OpenType]](https://mooniak.github.io/dinamina-font/fontspector/fontspector-report.html)
+[![][Universal]](https://mooniak.github.io/dinamina-font/fontspector/fontspector-report.html)
+[![][Google Fonts]](https://mooniak.github.io/dinamina-font/fontspector/fontspector-report.html)
+[![][Glyphset]](https://mooniak.github.io/dinamina-font/fontspector/fontspector-report.html)
 
-[Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FFontspectorQA.json
-[OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOpentypeSpecificationChecks.json
-[Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FUniversalProfileChecks.json
-[Google Fonts]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FFontFileChecks.json
-[Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FOutlineCorrectnessChecks.json
-[Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Fgooglefonts.github.io%2Fgooglefonts-project-template%2Fbadges%2FGlyphsetChecks.json
+[Fontspector]: https://img.shields.io/endpoint?url=https%3A%2F%2Fmooniak.github.io%2Fdinamina-font%2Fbadges%2FFontspectorQA.json
+[OpenType]: https://img.shields.io/endpoint?url=https%3A%2F%2Fmooniak.github.io%2Fdinamina-font%2Fbadges%2FOpentypeSpecificationChecks.json
+[Universal]: https://img.shields.io/endpoint?url=https%3A%2F%2Fmooniak.github.io%2Fdinamina-font%2Fbadges%2FUniversalProfileChecks.json
+[Google Fonts]: https://img.shields.io/endpoint?url=https%3A%2F%2Fmooniak.github.io%2Fdinamina-font%2Fbadges%2FFontFileChecks.json
+[Outline Correctness]: https://img.shields.io/endpoint?url=https%3A%2F%2Fmooniak.github.io%2Fdinamina-font%2Fbadges%2FOutlineCorrectnessChecks.json
+[Glyphset]: https://img.shields.io/endpoint?url=https%3A%2F%2Fmooniak.github.io%2Fdinamina-font%2Fbadges%2FGlyphsetChecks.json
 
 Dinamina is a Sinhala font by Pushpananda Ekanayake.
 
