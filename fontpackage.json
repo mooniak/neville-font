@@ -1,0 +1,87 @@
+{
+  "name": "Dinamina",
+  "id": "dinamina",
+  "type": "family",
+  "designer": [
+    "Mooniak"
+  ],
+  "scripts": [
+    "Sinh",
+    "Latn"
+  ],
+  "description": "Dinamina, a Sinhala typeface from the FontMaster legacy collection, revived by mooniak.",
+  "license": "OFL-1.1",
+  "channels": [
+    "release",
+    "dev",
+    "nightly"
+  ],
+  "versions_provider": "tags",
+  "repository": {
+    "url": "https://github.com/mooniak/dinamina-font",
+    "type": "git"
+  },
+  "homepage_url": "https://src.mooniak.com/dinamina-font/",
+  "issues_url": "https://github.com/mooniak/dinamina-font/issues/",
+  "funding_url": "https://opencollective.com/akuruxyz/projects/lanka-font-library",
+  "foundry": {
+    "name": "mooniak",
+    "email": "hello@mooniak.com",
+    "url": "https://mooniak.com/",
+    "vendor_id": "MNIK"
+  },
+  "designers": [
+    {
+      "name": "Mooniak",
+      "email": "",
+      "url": ""
+    }
+  ],
+  "maintenance": {
+    "status": "actively-developed",
+    "comment": ""
+  },
+  "tools": "",
+  "progress": {
+    "design": 70,
+    "family_styles": 100,
+    "character_set": 30,
+    "drawing_quality": 30,
+    "spacing": 20,
+    "kerning": 0,
+    "hinting": 100,
+    "opentype_features": 100
+  },
+  "tags": {
+    "style": "",
+    "contrast": "",
+    "width": "normal",
+    "body_height": "",
+    "intended_usage": "text",
+    "figures": "normal",
+    "languages": [
+      "si_LK",
+      "en_US"
+    ],
+    "related_fonts": []
+  },
+  "directory": {
+    "listed": true,
+    "display_texts": {
+      "en_US": ""
+    },
+    "display_images": {
+      "banner": "",
+      "thumbnail": "",
+      "small": "",
+      "medium": "",
+      "large": ""
+    },
+    "links": {
+      "font_in_use": "",
+      "googlefonts": "",
+      "fontlibrary_org": "",
+      "typekit": ""
+    }
+  }
+}
