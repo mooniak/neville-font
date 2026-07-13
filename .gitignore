@@ -39,3 +39,6 @@ Thumbs.db
 *(Otomatik Kaydedildi).*
 *（自动存储）.*
 *（已自動儲存）.*
+
+# Glyphs editor UI state (not source)
+UIState.plist
