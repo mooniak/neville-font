@@ -1,9 +1,8 @@
 sources:
-  - DinaminaBold.glyphspackage
-  - DinaminaLight.glyphspackage
+  - Dinamina.glyphspackage
 outputDir: "../fonts"
-buildVariable: false
-buildStatic: true
+buildVariable: true
+buildStatic: false
 buildTTF: true
 buildOTF: true
 buildWebfont: true
