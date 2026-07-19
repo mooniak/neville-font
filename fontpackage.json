@@ -6,8 +6,7 @@
     "Pushpananda Ekanayake"
   ],
   "scripts": [
-    "Sinh",
-    "Latn"
+    "Sinh"
   ],
   "description": "Dinamina, a Sinhala typeface from the FontMaster legacy collection, revived by mooniak.",
   "license": "OFL-1.1",
@@ -59,8 +58,7 @@
     "intended_usage": "body text",
     "figures": "normal",
     "languages": [
-      "si_LK",
-      "en_US"
+      "si_LK"
     ],
     "related_fonts": []
   },
