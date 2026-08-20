@@ -1,0 +1,34 @@
+{
+category = Mark;
+glyphname = "eesign-sinh";
+layers = (
+{
+layerId = "461683DE-22D3-4776-8C07-114AEE93C734";
+shapes = (
+{
+ref = "esign-sinh";
+},
+{
+pos = (676,0);
+ref = "virama-sinh";
+}
+);
+width = 710;
+},
+{
+layerId = "BEA2A8F8-D0B1-484C-A0C7-2628CBFCFA74";
+shapes = (
+{
+ref = "esign-sinh";
+},
+{
+pos = (676,0);
+ref = "virama-sinh";
+}
+);
+width = 710;
+}
+);
+subCategory = Spacing;
+unicode = 3546;
+}
