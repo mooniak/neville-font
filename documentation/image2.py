@@ -13,19 +13,20 @@ from fontTools.misc.fixedTools import floatToFixedToStr
 import subprocess
 import sys
 import argparse
+import glob
 
 # Constants, these are the main "settings" for the image
 WIDTH, HEIGHT, MARGIN, FRAMES = 2048, 1024, 128, 1
-FONT_PATH = "fonts/ttf/RadioCanadaDisplay-Regular.ttf"
+FONT_PATH = (sorted(glob.glob("fonts/ttf/*.ttf")) or sorted(glob.glob("fonts/variable/*.ttf")))[0]
 FONT_LICENSE = "OFL v1.1"
 AUXILIARY_FONT = "Helvetica"
 AUXILIARY_FONT_SIZE = 48
 
-LINE_ONE = "ABCDEFGHIJKLMNOPQ"
-LINE_TWO = "RSTUVWXYZ123456789"
-LINE_THREE = "abcdefghijklmnopqrstu"
-LINE_FOUR = "vwxyz,.;:!@#$%^&*(){}[]"
-BIG_TEXT_FONT_SIZE = 160
+LINE_ONE = "අආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖ"
+LINE_TWO = "කඛගඝඞඟචඡජඣඤඥඦටඨඩඪණ"
+LINE_THREE = "ඬතථදධනඳපඵබභමඹයරලවශ"
+LINE_FOUR = "ෂසහළෆ0123456789෴"
+BIG_TEXT_FONT_SIZE = 116
 BIG_TEXT_SIDE_MARGIN = MARGIN * 1
 BIG_TEXT_BOTTOM_MARGIN = MARGIN * 5.45
 
@@ -45,7 +46,7 @@ ttFont = TTFont(FONT_PATH)
 # Constants that are worked out dynamically
 MY_URL = subprocess.check_output("git remote get-url origin", shell=True).decode()
 MY_HASH = subprocess.check_output("git rev-parse --short HEAD", shell=True).decode()
-FONT_NAME = ttFont["name"].getDebugName(4)
+FONT_NAME = "Dinamina"
 FONT_VERSION = "v%s" % floatToFixedToStr(ttFont["head"].fontRevision, 16)
 
 
