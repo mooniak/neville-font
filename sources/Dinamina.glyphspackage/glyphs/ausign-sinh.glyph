@@ -9,11 +9,11 @@ shapes = (
 ref = "esign-sinh";
 },
 {
-pos = (509,0);
+pos = (594,0);
 ref = "vocaliclsign-sinh";
 }
 );
-width = 832;
+width = 993;
 },
 {
 layerId = "BEA2A8F8-D0B1-484C-A0C7-2628CBFCFA74";
@@ -22,11 +22,11 @@ shapes = (
 ref = "esign-sinh";
 },
 {
-pos = (509,0);
+pos = (594,0);
 ref = "vocaliclsign-sinh";
 }
 );
-width = 832;
+width = 993;
 }
 );
 subCategory = Spacing;

@@ -9,11 +9,11 @@ shapes = (
 ref = "esign-sinh";
 },
 {
-pos = (676,0);
+pos = (835,0);
 ref = "virama-sinh";
 }
 );
-width = 710;
+width = 877;
 },
 {
 layerId = "BEA2A8F8-D0B1-484C-A0C7-2628CBFCFA74";
@@ -22,11 +22,11 @@ shapes = (
 ref = "esign-sinh";
 },
 {
-pos = (676,0);
+pos = (835,0);
 ref = "virama-sinh";
 }
 );
-width = 710;
+width = 877;
 }
 );
 subCategory = Spacing;

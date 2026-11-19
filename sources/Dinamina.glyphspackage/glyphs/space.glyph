@@ -3,11 +3,11 @@ glyphname = space;
 layers = (
 {
 layerId = "461683DE-22D3-4776-8C07-114AEE93C734";
-width = 200;
+width = 247;
 },
 {
 layerId = "BEA2A8F8-D0B1-484C-A0C7-2628CBFCFA74";
-width = 200;
+width = 247;
 }
 );
 unicode = 32;

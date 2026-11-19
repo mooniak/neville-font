@@ -1,5 +1,5 @@
 {
-.appVersion = "3513";
+.appVersion = "3532";
 .formatVersion = 3;
 axes = (
 {
@@ -1631,30 +1631,25 @@ axesValues = (
 );
 guides = (
 {
-pos = (0,219);
+pos = (0,271);
 }
 );
 iconName = Light;
 id = "461683DE-22D3-4776-8C07-114AEE93C734";
 metricValues = (
 {
-over = 0;
-pos = 975;
+pos = 1205;
 },
 {
-over = 0;
-pos = 555;
+pos = 686;
 },
 {
-over = 0;
-pos = -300;
+pos = -371;
 },
 {
-over = 0;
 },
 {
-over = 0;
-pos = 369;
+pos = 456;
 }
 );
 name = Light;
@@ -1665,30 +1660,25 @@ axesValues = (
 );
 guides = (
 {
-pos = (0,209);
+pos = (0,258);
 }
 );
 iconName = Bold;
 id = "BEA2A8F8-D0B1-484C-A0C7-2628CBFCFA74";
 metricValues = (
 {
-over = 0;
-pos = 975;
+pos = 1205;
 },
 {
-over = 0;
-pos = 700;
+pos = 865;
 },
 {
-over = 0;
-pos = -300;
+pos = -371;
 },
 {
-over = 0;
 },
 {
-over = 0;
-pos = 501;
+pos = 619;
 }
 );
 name = Bold;
@@ -1714,8 +1704,6 @@ instanceInterpolations = {
 name = Bold;
 }
 );
-kerningLTR = {
-};
 metrics = (
 {
 type = ascender;
@@ -1806,20 +1794,18 @@ value = MNIK;
 );
 }
 );
-stems = (
-);
 unitsPerEm = 1000;
 userData = {
 GSDimensionPlugin.Dimensions = {
 "461683DE-22D3-4776-8C07-114AEE93C734" = {
-HH = 53;
-HV = 94;
-OH = 71;
-OV = 91;
-nV = 165;
-oH = 65;
-oV = 90;
-tH = 55;
+HH = 65;
+HV = 116;
+OH = 88;
+OV = 112;
+nV = 204;
+oH = 80;
+oV = 111;
+tH = 68;
 };
 };
 };
