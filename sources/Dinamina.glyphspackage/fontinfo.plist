@@ -1631,7 +1631,7 @@ tag = psts;
 fontMaster = (
 {
 axesValues = (
-200
+300
 );
 guides = (
 {
@@ -1660,7 +1660,7 @@ name = Light;
 },
 {
 axesValues = (
-600
+700
 );
 guides = (
 {
@@ -1691,21 +1691,23 @@ name = Bold;
 instances = (
 {
 axesValues = (
-200
+300
 );
 instanceInterpolations = {
 "461683DE-22D3-4776-8C07-114AEE93C734" = 1;
 };
 name = Light;
+weightClass = 300;
 },
 {
 axesValues = (
-600
+700
 );
 instanceInterpolations = {
 "BEA2A8F8-D0B1-484C-A0C7-2628CBFCFA74" = 1;
 };
 name = Bold;
+weightClass = 700;
 }
 );
 metrics = (
