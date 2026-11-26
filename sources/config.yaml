@@ -1,5 +1,5 @@
 sources:
-  - Dinamina.glyphspackage
+  - Neville.glyphspackage
 outputDir: "../fonts"
 buildVariable: true
 buildStatic: false

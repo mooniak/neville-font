@@ -1,0 +1,47 @@
+{
+category = Mark;
+glyphname = "eesign-sinh";
+layers = (
+{
+layerId = "461683DE-22D3-4776-8C07-114AEE93C734";
+shapes = (
+{
+ref = "esign-sinh";
+},
+{
+pos = (835,0);
+ref = "virama-sinh";
+}
+);
+width = 877;
+},
+{
+layerId = "BEA2A8F8-D0B1-484C-A0C7-2628CBFCFA74";
+shapes = (
+{
+ref = "esign-sinh";
+},
+{
+pos = (835,0);
+ref = "virama-sinh";
+}
+);
+width = 877;
+},
+{
+layerId = "5FDDEBC8-C366-4D14-81C8-B2446899DAD0";
+shapes = (
+{
+ref = "esign-sinh";
+},
+{
+pos = (835,0);
+ref = "virama-sinh";
+}
+);
+width = 877;
+}
+);
+subCategory = Spacing;
+unicode = 3546;
+}
