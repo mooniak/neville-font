@@ -1076,6 +1076,10 @@ value = MNIK;
 name = fsType;
 value = (
 );
+},
+{
+name = "Use Typo Metrics";
+value = 1;
 }
 );
 date = "2024-05-04 16:49:07 +0000";
@@ -1727,7 +1731,7 @@ key = copyrights;
 values = (
 {
 language = dflt;
-value = "Copyright (c) 2024 Pushpanada Eknayaka (c) 2024 Mooniak. All rights reserved.";
+value = "Copyright 2024 Pushpananda Ekanayake, Copyright 2024 Mooniak. All rights reserved.";
 }
 );
 },
