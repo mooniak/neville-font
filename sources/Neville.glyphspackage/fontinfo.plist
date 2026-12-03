@@ -1251,7 +1251,7 @@ key = descriptions;
 values = (
 {
 language = dflt;
-value = "A font by Pushpanada Ekanayake, produced for future and distributed by Mooniak.";
+value = "A font by Many Designers, produced for future and distributed by Mooniak.";
 }
 );
 },
@@ -1260,7 +1260,7 @@ key = designers;
 values = (
 {
 language = dflt;
-value = "Pushpanada Ekanayake";
+value = "Many Designers";
 }
 );
 },
@@ -1325,5 +1325,5 @@ tH = 68;
 };
 };
 versionMajor = 0;
-versionMinor = 10;
+versionMinor = 700;
 }

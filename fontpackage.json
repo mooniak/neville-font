@@ -3,7 +3,7 @@
   "id": "neville",
   "type": "family",
   "designer": [
-    "Pushpananda Ekanayake"
+    "Many Designers"
   ],
   "scripts": [
     "Sinh"
@@ -15,6 +15,7 @@
     "canary",
     "dev"
   ],
+  "maturity": "sketch",
   "versions_provider": "tags",
   "repository": {
     "url": "https://github.com/mooniak/neville-font",
@@ -31,9 +32,9 @@
   },
   "designers": [
     {
-      "name": "Pushpananda Ekanayake",
+      "name": "Many Designers",
       "email": "",
-      "url": "https://isiwara.lk/"
+      "url": ""
     }
   ],
   "maintenance": {
