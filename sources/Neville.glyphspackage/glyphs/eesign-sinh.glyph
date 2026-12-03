@@ -22,11 +22,11 @@ shapes = (
 ref = "esign-sinh";
 },
 {
-pos = (835,0);
+pos = (865,0);
 ref = "virama-sinh";
 }
 );
-width = 877;
+width = 937;
 },
 {
 layerId = "5FDDEBC8-C366-4D14-81C8-B2446899DAD0";
