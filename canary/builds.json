@@ -1,0 +1,125 @@
+[
+ {
+  "family": "Neville",
+  "commit": "66e31a25325a6d36024b7c077b8b1cfec0dc1e08",
+  "commit_short": "66e31a2",
+  "version": "0.800",
+  "generated_at": "2026-12-03T07:17:33Z",
+  "stage": {
+   "n": 1,
+   "name": "Bootstrap",
+   "cumulative": 9,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 68,
+   "counts": {
+    "FAIL": 1,
+    "WARN": 29,
+    "SKIP": 35,
+    "INFO": 13,
+    "PASS": 93
+   },
+   "total_checks": 171
+  },
+  "run_url": "https://github.com/mooniak/neville-font/actions/runs/47056581397",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/neville-font"
+ },
+ {
+  "family": "Neville",
+  "commit": "8d3d42db4f7a61456365a6cb89c84d97b2497ddb",
+  "commit_short": "8d3d42d",
+  "version": "0.700",
+  "generated_at": "2026-12-03T01:39:15Z",
+  "stage": {
+   "n": 1,
+   "name": "Bootstrap",
+   "cumulative": 9,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 70,
+   "counts": {
+    "FAIL": 1,
+    "WARN": 25,
+    "SKIP": 35,
+    "INFO": 13,
+    "PASS": 93
+   },
+   "total_checks": 167
+  },
+  "run_url": "https://github.com/mooniak/neville-font/actions/runs/47013175252",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/neville-font"
+ },
+ {
+  "family": "Neville",
+  "commit": "dfe68cf3da4e806ef54f1810c3ddf63ade9a14a2",
+  "commit_short": "dfe68cf",
+  "version": "0.700",
+  "generated_at": "2026-12-03T01:31:05Z",
+  "stage": {
+   "n": 1,
+   "name": "Bootstrap",
+   "cumulative": 9,
+   "total": 110,
+   "gate_met": true,
+   "kernel_checkable_complete": false,
+   "kernel_complete": null,
+   "unverified_kernel_entries": [
+    "classic-conjuncts",
+    "conjunct-i-forms",
+    "ksha",
+    "rakaransaya",
+    "repaya",
+    "yansaya"
+   ]
+  },
+  "qa": {
+   "profile": "mooniak",
+   "verdict": "fail",
+   "pass_rate": 71,
+   "counts": {
+    "FAIL": 1,
+    "WARN": 25,
+    "SKIP": 35,
+    "INFO": 12,
+    "PASS": 93
+   },
+   "total_checks": 166
+  },
+  "run_url": "https://github.com/mooniak/neville-font/actions/runs/47012008866",
+  "ref_name": "dev",
+  "channel": "canary",
+  "repository": "mooniak/neville-font"
+ }
+]

@@ -1,0 +1,160 @@
+{
+  "id": "neville",
+  "family": "Neville",
+  "scripts": [
+    "Sinh"
+  ],
+  "version": "0.800",
+  "channel": "canary",
+  "commit": "66e31a25325a6d36024b7c077b8b1cfec0dc1e08",
+  "commit_short": "66e31a2",
+  "ref_name": "dev",
+  "repository": "mooniak/neville-font",
+  "run_url": "https://github.com/mooniak/neville-font/actions/runs/47056581397",
+  "actor": "pathumego",
+  "generated_at": "2026-12-03T07:17:33Z",
+  "qa": {
+    "profile": "mooniak",
+    "verdict": "fail",
+    "pass_rate": 68,
+    "counts": {
+      "FAIL": 1,
+      "WARN": 29,
+      "SKIP": 35,
+      "INFO": 13,
+      "PASS": 93
+    },
+    "total_checks": 171
+  },
+  "stage": {
+    "n": 1,
+    "name": "Bootstrap",
+    "cumulative": 9,
+    "total": 110,
+    "gate_met": true,
+    "kernel_checkable_complete": false,
+    "kernel_complete": null,
+    "unverified_kernel_entries": [
+      "classic-conjuncts",
+      "conjunct-i-forms",
+      "ksha",
+      "rakaransaya",
+      "repaya",
+      "yansaya"
+    ]
+  },
+  "files": [
+    {
+      "path": "fonts/variable/NevilleCANARY[wght].ttf",
+      "format": "ttf",
+      "bytes": 633824,
+      "sha256": "982b7ad214073fcd2ba240a24dfc451fd0a2446587bb283f701faa70d3887193",
+      "style": "Regular",
+      "kind": "variable"
+    },
+    {
+      "path": "fonts/webfonts/NevilleCANARY[wght].woff2",
+      "format": "woff2",
+      "bytes": 194488,
+      "sha256": "b2dd8b419d6ab0b77e70505bade19de83ecac0368b2fbdcd505f427e29a7ec3d",
+      "style": "Regular",
+      "kind": "variable"
+    }
+  ],
+  "proof_gate": {
+    "stage": 1,
+    "gated": true,
+    "shown": [
+      "shape-groups",
+      "sinhala-alphabet",
+      "spacing_strings",
+      "test-texts-stages"
+    ],
+    "withheld": [
+      [
+        "classical-texts",
+        9
+      ],
+      [
+        "conjuncts",
+        9
+      ],
+      [
+        "devanagari-pangram",
+        9
+      ],
+      [
+        "display-strings",
+        4
+      ],
+      [
+        "indo-arabic-numerals",
+        4
+      ],
+      [
+        "kern-pairs",
+        3
+      ],
+      [
+        "libreoffice-ui-strings",
+        4
+      ],
+      [
+        "marks",
+        5
+      ],
+      [
+        "mixed-script",
+        9
+      ],
+      [
+        "multiscript",
+        9
+      ],
+      [
+        "numerals",
+        4
+      ],
+      [
+        "ot-features",
+        9
+      ],
+      [
+        "pali-and-sanskrit-words",
+        9
+      ],
+      [
+        "prose",
+        4
+      ],
+      [
+        "punctuation",
+        4
+      ],
+      [
+        "rakar",
+        9
+      ],
+      [
+        "signs-combinations",
+        5
+      ],
+      [
+        "sinhala-pangram",
+        3
+      ],
+      [
+        "structured-texts",
+        4
+      ],
+      [
+        "tamil-pangram",
+        9
+      ]
+    ],
+    "missing_for_next": [
+      "fam-i-term"
+    ],
+    "scripts": []
+  }
+}
