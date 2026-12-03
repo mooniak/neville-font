@@ -1242,7 +1242,7 @@ key = copyrights;
 values = (
 {
 language = dflt;
-value = "Copyright 2024 Pushpananda Ekanayake, Copyright 2024 Mooniak. All rights reserved.";
+value = "Copyright 2026 The Neville Project Authors (https://github.com/mooniak/neville-font)";
 }
 );
 },

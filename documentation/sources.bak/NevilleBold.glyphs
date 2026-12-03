@@ -80979,7 +80979,7 @@ key = copyrights;
 values = (
 {
 language = dflt;
-value = "Copyright (c) 2024 Pushpanada Eknayaka (c) 2024 Mooniak. All rights reserved.";
+value = "Copyright 2026 The Neville Project Authors (https://github.com/mooniak/neville-font)";
 }
 );
 },
@@ -80988,7 +80988,7 @@ key = descriptions;
 values = (
 {
 language = dflt;
-value = "A font by Pushpanada Ekanayake, produced for future and distributed by Mooniak.";
+value = "A font by Many Designers, produced for future and distributed by Mooniak.";
 }
 );
 },
@@ -80997,7 +80997,7 @@ key = designers;
 values = (
 {
 language = dflt;
-value = "Pushpanada Ekanayake";
+value = "Many Designers";
 }
 );
 },
