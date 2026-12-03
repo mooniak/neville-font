@@ -1,6 +1,6 @@
 {
   "name": "Neville",
-  "id": "dinamina",
+  "id": "neville",
   "type": "family",
   "designer": [
     "Pushpananda Ekanayake"
@@ -17,11 +17,11 @@
   ],
   "versions_provider": "tags",
   "repository": {
-    "url": "https://github.com/mooniak/dinamina-font",
+    "url": "https://github.com/mooniak/neville-font",
     "type": "git"
   },
-  "homepage_url": "https://src.mooniak.com/dinamina-font/",
-  "issues_url": "https://github.com/mooniak/dinamina-font/issues/",
+  "homepage_url": "https://src.mooniak.com/neville-font/",
+  "issues_url": "https://github.com/mooniak/neville-font/issues/",
   "funding_url": "https://opencollective.com/akuruxyz/projects/lanka-font-library",
   "foundry": {
     "name": "mooniak",
