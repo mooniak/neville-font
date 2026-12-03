@@ -26,7 +26,7 @@ LINE_ONE = "අආඇඈඉඊඋඌඍඎඏඐඑඒඓඔඕඖ"
 LINE_TWO = "කඛගඝඞඟචඡජඣඤඥඦටඨඩඪණ"
 LINE_THREE = "ඬතථදධනඳපඵබභමඹයරලවශ"
 LINE_FOUR = "ෂසහළෆ0123456789෴"
-BIG_TEXT_FONT_SIZE = 116
+BIG_TEXT_FONT_SIZE = 108
 BIG_TEXT_SIDE_MARGIN = MARGIN * 1
 BIG_TEXT_BOTTOM_MARGIN = MARGIN * 5.45
 
